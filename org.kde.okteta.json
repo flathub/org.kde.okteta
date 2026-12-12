@@ -47,8 +47,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/okteta/0.26.28/src/okteta-0.26.28.tar.xz",
-                    "sha256": "e22cdf1d05713f60348f8ed6a85fbb92111a25a9d2fad8bf2999c4a9d0fb4ec7",
+                    "url": "https://download.kde.org/stable/okteta/0.26.29/src/okteta-0.26.29.tar.xz",
+                    "sha256": "0ea0eb468101550c5f78d214ea6c10c64eb1dcbc94acff220d78678755438d0e",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 229042,
